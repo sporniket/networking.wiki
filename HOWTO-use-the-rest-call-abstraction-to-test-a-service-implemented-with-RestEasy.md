@@ -1,4 +1,4 @@
-# Factory to use RestEasy test classes
+**Factory to use RestEasy test classes :**
 
 ```java
 package xxx ;
@@ -63,7 +63,7 @@ public class RestCallFactoryRestEasy {
 
 ```
 
-Then, in a base class for the test classes : 
+**Base class for the test classes :**
 
 ```java
 import org.jboss.resteasy.mock.MockDispatcherFactory ;
@@ -81,7 +81,7 @@ public abstract class MyBaseClassForTests {
 }
 ```
 
-Then in a test class : 
+** Call in a test class : **
 
 ```java
 public class MyTestClass extends MyBaseClassForTests {
