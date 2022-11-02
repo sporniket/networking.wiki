@@ -81,7 +81,7 @@ public abstract class MyBaseClassForTests {
 }
 ```
 
-** Call in a test class : **
+**Call in a test class :**
 
 ```java
 public class MyTestClass extends MyBaseClassForTests {
